@@ -3,7 +3,7 @@
 > **IEEE IES Generative AI Challange 2026** — Cross-severity bearing fault attribution using LLM reasoning, paired with a semantic safety shield. Includes a preliminary small-model adaptation study (LoRA-SFT + DPO on Qwen 2.5-0.5B).
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Status: Hackathon Submission](https://img.shields.io/badge/status-hackathon%20submission-orange.svg)]()
 
 **Authors:** Mohamed Alwathiq Ali, Moaz Jalal — Universiti Teknologi Malaysia
@@ -458,5 +458,11 @@ The paper PDF is available in `paper/main.pdf` and the editable Overleaf source 
 The authorship team would like to acknowledge the vision, support and guidance of the IEEE Industrial Electronics Society in conducting the Generative AI Hackathon under the leadership of Daswin De Silva and Lakshitha Gunasekara.
 
 ---
+
+## License
+
+The code and notebooks in this repository are released under the [MIT License](LICENSE).
+
+The MIT License does not cover the paper in `paper/` or the dataset files in `data/`. The paper may be subject to IEEE copyright.
 
 CWRU Bearing Dataset is provided by the Case Western Reserve University Bearing Data Center under their own terms; please consult the [CWRU Bearing Data Center website](https://engineering.case.edu/bearingdatacenter) before redistribution.
